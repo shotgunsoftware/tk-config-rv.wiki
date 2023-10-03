@@ -4,6 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 
+# v2.0.1
+**2023-Oct-3**
+
+Update core, apps and frameworks to the latest.
+
 # v2.0.0
 **2023-Mar-31**
 
